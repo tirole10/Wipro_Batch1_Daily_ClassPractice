@@ -1,7 +1,7 @@
 # Wipro_Batch1_Daily_ClassPractice
 ## Important Note
 
-My latest Maven Automation Project is available in the **master** branch.
+My latest Maven Automation Project(Day 8 to day 29) is available in the **master** branch.
 
 To view the project:
 
